@@ -1,0 +1,139 @@
+{
+  "_instructions": "=== EDIT TEXT HERE - NO CODING REQUIRED ===",
+  "_note": "Simply change the text between quotes. Save the file and refresh your browser to see changes.",
+
+  "company": {
+    "name": "Shiv Transport",
+    "tagline": "Your Trusted Partner in Logistics Excellence",
+    "shortName": "ST",
+    "domain": "shivtransport.com",
+    "email": "stcindia12@yahoo.com",
+    "whatsapp": "9370144964"
+  },
+
+  "hero": {
+    "heading": "Shiv Transport",
+    "subheading": "Your Trusted Partner in Pan-India Logistics",
+    "ctaButton": "Get a Quote",
+    "ctaButtonLink": "#contact",
+    "features": [
+      { "icon": "truck", "text": "50+ Fleet Vehicles" },
+      { "icon": "map", "text": "Pan-India Network" },
+      { "icon": "clock", "text": "On-Time Delivery" },
+      { "icon": "shield", "text": "Insured Cargo" }
+    ],
+    "description": "We specialize in safe, timely, and efficient transportation of industrial goods across India. Trusted by leading corporations for over 30 years."
+  },
+
+  "about": {
+    "sectionTitle": "About Us",
+    "heading": "Trusted Transport Partner for Over 30 Years",
+    "description": "Shiv Transport is a leading logistics company specializing in safe, timely, and efficient transportation of goods across India. With a fleet of modern vehicles and a dedicated team of professionals, we ensure your cargo reaches its destination securely.",
+    "paragraph2": "Our commitment to excellence has earned us the trust of major industrial clients. We handle everything from heavy machinery to delicate equipment with the utmost care and professionalism.",
+    "highlights": [
+      "Pan-India Network Coverage",
+      "24/7 Customer Support",
+      "GPS-Enabled Fleet Tracking",
+      "Timely & Safe Delivery"
+    ]
+  },
+
+  "services": {
+    "sectionTitle": "Our Services",
+    "heading": "Comprehensive Logistics Solutions",
+    "items": [
+      {
+        "icon": "truck",
+        "title": "Full Truck Load (FTL)",
+        "description": "Dedicated trucks for large shipments ensuring faster transit times and reduced handling."
+      },
+      {
+        "icon": "clock",
+        "title": "Express Delivery",
+        "description": "Time-critical shipments with guaranteed delivery windows for urgent cargo."
+      },
+      {
+        "icon": "industry",
+        "title": "Industrial Transport",
+        "description": "Specialized handling of heavy machinery, equipment, and industrial goods."
+      },
+      {
+        "icon": "shield",
+        "title": "Insured Cargo",
+        "description": "Comprehensive cargo insurance for complete peace of mind during transit."
+      }
+    ]
+  },
+
+  "clients": {
+    "sectionTitle": "Our Clients",
+    "heading": "Trusted by Industry Leaders",
+    "description": "We are proud to serve some of India's most prestigious companies.",
+    "list": [
+      "Ballarpur Industries Ltd",
+      "ISGEC",
+      "SRF",
+      "Garware Technical Fibres Ltd"
+    ],
+    "disclaimer": "Logos are used for reference only. All trademarks belong to their respective owners."
+  },
+
+  "gallery": {
+    "sectionTitle": "Gallery",
+    "heading": "Our Fleet & Operations",
+    "description": "Take a look at our modern fleet and professional operations."
+  },
+
+  "contact": {
+    "sectionTitle": "Contact Us",
+    "heading": "Get In Touch",
+    "description": "Ready to ship? Contact us for reliable transport solutions.",
+    "addressLabel": "Address",
+    "address": "4D First Floor, Sagar Corner, Nashik Phata, Kasarwadi, Pune-411034",
+    "mapUrl": "https://maps.app.goo.gl/5Wjuwz2LU6NRpoob7?g_st=aw",
+    "phoneLabel": "Phone",
+    "emailLabel": "Email",
+    "contacts": [
+      {
+        "name": "Rajbir Choudhary",
+        "phone": "9370144964",
+        "role": "Director"
+      },
+      {
+        "name": "Sachin Choudhary",
+        "phone": "7507254107",
+        "role": "Manager"
+      }
+    ],
+    "formLabels": {
+      "name": "Your Name",
+      "email": "Your Email",
+      "phone": "Your Phone",
+      "message": "Your Message",
+      "submit": "Send via WhatsApp"
+    }
+  },
+
+  "footer": {
+    "copyright": "Shiv Transport. All Rights Reserved.",
+    "tagline": "Delivering Trust, One Shipment at a Time"
+  },
+
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "clients": "Clients",
+    "gallery": "Gallery",
+    "contact": "Contact"
+  },
+
+  "stats": {
+    "items": [
+      { "value": "500+", "label": "Successful Deliveries" },
+      { "value": "50+", "label": "Fleet Vehicles" },
+      { "value": "30+", "label": "Years Experience" },
+      { "value": "100%", "label": "Client Satisfaction" }
+    ]
+  }
+}

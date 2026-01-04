@@ -1,0 +1,53 @@
+{
+  "_instructions": "=== GALLERY IMAGES - EDIT HERE ===",
+  "_note": "Add your images to the 'Photos' folder, then list them here. Each image needs: src (file path), alt (description), caption (optional text shown in lightbox).",
+  "_example": "{ \"src\": \"Photos/truck1.jpg\", \"alt\": \"Our modern fleet truck\", \"caption\": \"Volvo FH16 - Long Haul Transport\" }",
+
+  "images": [
+    {
+      "src": "Photos/P1.jpeg",
+      "alt": "Shiv Transport Fleet",
+      "caption": "Our reliable transport fleet"
+    },
+    {
+      "src": "Photos/P2.jpeg",
+      "alt": "Transport operations",
+      "caption": "Professional transport services"
+    },
+    {
+      "src": "Photos/P3.jpeg",
+      "alt": "Cargo handling",
+      "caption": "Safe cargo handling"
+    },
+    {
+      "src": "Photos/P4.jpeg",
+      "alt": "Delivery service",
+      "caption": "On-time delivery service"
+    },
+    {
+      "src": "Photos/P5.jpeg",
+      "alt": "Fleet vehicles",
+      "caption": "Modern fleet of vehicles"
+    },
+    {
+      "src": "Photos/P6.jpeg",
+      "alt": "Transport truck",
+      "caption": "Heavy-duty transport"
+    },
+    {
+      "src": "Photos/P7.jpeg",
+      "alt": "Logistics operations",
+      "caption": "Efficient logistics operations"
+    },
+    {
+      "src": "Photos/P8.jpeg",
+      "alt": "Consignment delivery",
+      "caption": "Reliable consignment services"
+    },
+    {
+      "src": "Photos/P9.jpeg",
+      "alt": "Transport services",
+      "caption": "Pan-India transport network"
+    }
+  ]
+}
