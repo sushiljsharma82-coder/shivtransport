@@ -136,10 +136,15 @@ function injectContent() {
     setText('email-label', siteContent.contact?.emailLabel);
     renderContactPersons();
 
-    // Google Maps link
-    const mapUrl = siteContent.contact?.mapUrl;
-    if (mapUrl) {
-        setAttr('map-link', 'href', mapUrl);
+    // Google Maps embed
+    const address = siteContent.contact?.address;
+    if (address) {
+        const encodedAddress = encodeURIComponent(address);
+        const mapEmbedUrl = `https://www.google.com/maps?q=${encodedAddress}&output=embed`;
+        const mapIframe = document.getElementById('google-map');
+        if (mapIframe) {
+            mapIframe.src = mapEmbedUrl;
+        }
     }
 
     // Contact email

@@ -281,22 +281,6 @@ button {
     transform: translateY(-2px);
 }
 
-.btn-map {
-    background: var(--color-primary);
-    color: var(--color-white);
-    gap: var(--spacing-2);
-    margin-top: var(--spacing-4);
-    font-size: var(--font-size-sm);
-}
-
-.btn-map:hover {
-    background: var(--color-accent);
-    transform: translateY(-2px);
-}
-
-.btn-map svg {
-    fill: currentColor;
-}
 
 /* ============================================
    HEADER & NAVIGATION
@@ -1115,6 +1099,43 @@ button {
     gap: var(--spacing-6);
 }
 
+/* Embedded Google Map */
+.map-container {
+    background: var(--color-white);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+}
+
+.map-container iframe {
+    display: block;
+    width: 100%;
+    min-height: 250px;
+}
+
+.map-address {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-3);
+    padding: var(--spacing-4);
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%);
+    color: var(--color-white);
+}
+
+.map-address-icon {
+    flex-shrink: 0;
+}
+
+.map-address-icon svg {
+    fill: var(--color-accent);
+}
+
+.map-address p {
+    font-size: var(--font-size-sm);
+    line-height: 1.4;
+    margin: 0;
+}
+
 .contact-card {
     background: var(--color-white);
     padding: var(--spacing-6);
@@ -1123,22 +1144,6 @@ button {
     text-align: center;
 }
 
-.contact-card.address-card {
-    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%);
-    color: var(--color-white);
-}
-
-.contact-card.address-card h3 {
-    color: var(--color-white);
-}
-
-.contact-card.address-card p {
-    color: var(--color-gray-200);
-}
-
-.contact-card.address-card .contact-icon svg {
-    fill: var(--color-white);
-}
 
 .contact-icon {
     font-size: 2rem;
